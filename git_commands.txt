@@ -1,0 +1,3 @@
+this is a practice how to deploy 
+i learned mkdir , touch , cd.. ,cd /d , cd foldername ,rm name ,cat file.txt ->tell content in file
+this is my learnng to go back to terminal press exc and write below :x
